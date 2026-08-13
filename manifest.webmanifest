@@ -1,0 +1,8 @@
+{
+  "name": "Coffee Shop & Café Business Kit",
+  "short_name": "Coffee Business Kit",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#fffaf2",
+  "theme_color": "#5a321c"
+}
